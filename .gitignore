@@ -1,0 +1,71 @@
+# Gradle
+.gradle/
+build/
+**/build/
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+local.properties
+
+# IDE
+.idea/
+!.idea/codeStyles/
+!.idea/inspectionProfiles/
+!.idea/runConfigurations/
+*.iml
+
+# Android
+*.jks
+*.keystore
+signing.properties
+keystore.properties
+
+# Kotlin build metadata
+.kotlin/
+
+# NDK / CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+.externalNativeBuild/
+.ninja_deps
+.ninja_log
+*.o
+*.map
+
+# Native binaries (built from source)
+**/*.so
+**/*.a
+*.xcframework
+
+# iOS / Xcode
+xcuserdata/
+DerivedData/
+
+# Kotlin/Native cinterop (generated from .def files)
+**/cinterop/**/*.kt
+**/.cinterop/
+
+# Third-party build artifacts
+third_party/libsrt/build/
+third_party/mbedtls/build/
+
+# Signing / publishing
+*.gpg
+secring.gpg
+
+# Test artifacts
+fuzz/corpus/
+fuzz/findings/
+benchmarks/results/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+*.tombstone
