@@ -19,6 +19,8 @@ dependencyResolutionManagement {
 
 rootProject.name = "srtium"
 
-include(":core")
+includeBuild("build-logic")
+
+include(":srtium-core")
 
 enableFeaturePreview("TYPESAFE_PROJECT_ACCESSORS")
